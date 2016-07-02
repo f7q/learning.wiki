@@ -1,6 +1,5 @@
-# GitHub
 
-## Fork
+# Fork
 プロジェクトをForkした時にすること
 1. masterブランチのままだと、扱いにくいのでブランチを分ける。
 2. Default branchを変更
