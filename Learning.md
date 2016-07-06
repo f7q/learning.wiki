@@ -10,6 +10,10 @@
 - CI Tools
  - Circle CI
  - Jenkins
+ - Travis
+ - Appveyor
+ - MyGet
+
 # 言語
 - C/CPP
 - CSharp
