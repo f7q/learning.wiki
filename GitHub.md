@@ -10,4 +10,21 @@
 ### Fork元が更新された場合
 Fork元のブランチを`git remote`->`git fetch`&`git merge`する。
 
+手順
+--
+1. fork後にgit checkout -b devとブランチを切る
+2. devブランチに中心を移動。
+3. git clone devブランチ、そこを中心に作業を進める。
+4. 以下、forkソースコードを操作。
+ 1. Topicブランチを切って議論
+ 2. PullRequestブランチを切ってもんぢて問題点を指摘
+
+git log --oneline -g -4 master  
+`git reset --hard master@{2}` or `git rebase -i master@{2}`  
+git remote add upstream `git://github.com/damienbod/AspNet5SQLite.git`  
+git fetch upstream  
+git branch -a  
+git merge upstream/master  
+git push -f origin master  
+
 https://www.amazon.co.jp/dp/4774156167
