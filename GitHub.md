@@ -15,6 +15,7 @@ Fork元のブランチを`git remote`->`git fetch`&`git merge`する。
 1. fork後にgit checkout -b devとブランチを切る
 2. devブランチに中心を移動。
 3. git clone devブランチ、そこを中心に作業を進める。
+ 1. ただブランチを切るだけでは駄目で、lockなどの何かしらの防御対策が必要。push時にmastarを選択してしまう。
 4. 以下、forkソースコードを操作。
  1. Topicブランチを切って議論
  2. PullRequestブランチを切ってもんぢて問題点を指摘
