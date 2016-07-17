@@ -7,12 +7,17 @@
 - Git
 - [GitHub](https://github.com/f7q/learning/wiki/GitHub)
 - Docker
-- CI Tools
+- CI ツール、サービス
  - Circle CI
  - Jenkins
  - Travis
  - Appveyor
  - MyGet
+- Document ツール、サービス
+ - pandoc by Markdown
+ - sphinx-doc by reStructuredText
+- UML
+ - PlanUML and PlanText
 
 # 言語
 - C/CPP
@@ -23,5 +28,11 @@
 
 # システム知識
 # 学術知識
+# パターン
+- Gofデザインパターン
+- Enterpriseデザインパターン
+- SQLアンチパターン
+- アナリストパターン
+- ドメインパターン
 
 etc...
