@@ -1,3 +1,12 @@
+# branch
+ローカルとリモートのブランチ名を変更する  
+ブランチ名をdevからbacklog_branchに変更する例  
+1.ローカルのブランチ名を変更  
+`git branch -m dev backlog_branch`  
+2.リモートのブランチ名を消す  
+`git push origin :dev`  
+3.変更済みローカルブランチをプッシュ  
+`git push origin backlog_branch`  
 
 # Fork
 プロジェクトをForkした時にすること
