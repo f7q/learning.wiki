@@ -14,6 +14,7 @@ HATEOAS仕様の実装
 - JSON-LD
 - Collection+JSON
 - Siren  
+
 ## Glory of REST
 ？？？？
 
