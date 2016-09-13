@@ -22,3 +22,8 @@ HATEOAS仕様の実装
 - RAML1.0
 - API Blueprint
 - Swagger2.0(OpenAPI2.0)
+
+# REST APIガイドラインについて
+- [Microsoftガイドライン](https://github.com/Microsoft/api-guidelines)
+- [ホワイトハウスガイドライン](https://github.com/WhiteHouse/api-standards)
+- [Terasolunaガイドライン](http://terasolunaorg.github.io/guideline/)
