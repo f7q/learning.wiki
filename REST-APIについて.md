@@ -13,7 +13,7 @@ HATEOAS仕様の実装
 - HAL+JSON
 - JSON-LD
 - Collection+JSON
-- Siren
+- Siren  
 ## Glory of REST
 ？？？？
 
