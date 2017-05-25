@@ -16,6 +16,7 @@
 - Document ツール、サービス
  - pandoc by Markdown
  - sphinx-doc by reStructuredText
+ - Docfx
 - UML
  - PlanUML and PlanText
 - Web Tools  
@@ -27,17 +28,28 @@
 # 言語
 - C/CPP
 - CSharp
+- FSharp
 - Java
 - ECMAScript
 - HTML
 
 # システム知識
 # 学術知識
+- BNF
+  - ABNF
+  - EBNF
 # パターン
 - Gofデザインパターン
+ - FactoryMethodパターン
 - Enterpriseデザインパターン
+ - Unit of Workパターン
 - SQLアンチパターン
 - アナリストパターン
 - ドメインパターン
+ - Stairwayパターン
+ - TransactionScriptパターン
+ - Repositoryパターン
+ - Domain Model パターン
+ - CQRS/ESパターン
 
 etc...
