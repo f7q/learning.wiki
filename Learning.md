@@ -8,22 +8,22 @@
 - [GitHub](https://github.com/f7q/learning/wiki/GitHub)
 - Docker
 - CI ツール、サービス
- - Circle CI
- - Jenkins
- - Travis
- - Appveyor
- - MyGet
+  - Circle CI
+  - Jenkins
+  - Travis
+  - Appveyor
+  - MyGet
 - Document ツール、サービス
- - pandoc by Markdown
- - sphinx-doc by reStructuredText
- - Docfx
+  - pandoc by Markdown
+  - sphinx-doc by reStructuredText
+  - Docfx
 - UML
- - PlanUML and PlanText
+  - PlanUML and PlanText
 - Web Tools  
- - IRC (gitter,Slack)
- - Blog (twitter, Qiita, Hatena)
- - GitHub Issue
- - Redmine
+  - IRC (gitter,Slack)
+  - Blog (twitter, Qiita, Hatena)
+  - GitHub Issue
+  - Redmine
 
 # 言語
 - C/CPP
@@ -38,18 +38,19 @@
 - BNF
   - ABNF
   - EBNF
+
 # パターン
 - Gofデザインパターン
- - FactoryMethodパターン
+  - FactoryMethodパターン
 - Enterpriseデザインパターン
- - Unit of Workパターン
+  - Unit of Workパターン
 - SQLアンチパターン
 - アナリストパターン
 - ドメインパターン
- - Stairwayパターン
- - TransactionScriptパターン
- - Repositoryパターン
- - Domain Model パターン
- - CQRS/ESパターン
+  - Stairwayパターン
+  - TransactionScriptパターン
+  - Repositoryパターン
+  - Domain Model パターン
+  - CQRS/ESパターン
 
 etc...
