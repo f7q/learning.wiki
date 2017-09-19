@@ -27,7 +27,7 @@
 
 # 言語
 - C/CPP
-- CSharp
+- [CSharp](https://github.com/f7q/learning/wiki/CSharp)
 - FSharp
 - Java
 - ECMAScript
