@@ -38,3 +38,13 @@ git merge upstream/master
 git push -f origin master  
 
 https://www.amazon.co.jp/dp/4774156167
+
+# tag
+`git tag -a [タグ名] -m "メッセージ"`  
+`git tag` or `git show [タグ名]`  
+```
+// 特定のタグだけ
+git push origin [タグ名]
+// プッシュされていない全てのタグ
+git push origin --tags
+```
