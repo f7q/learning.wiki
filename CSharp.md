@@ -13,12 +13,12 @@ System.Console.WriteLine(null ?? "nullだったら文字を返す");
 
 引数入力
 ```csharp
-bool IsExists(int id)
+bool Exists(int id)
 {
   return this.IsExists(test: "aaa");
 }
 
-bool ValueExists(int id = 10, string test)
+bool IsExists(int id = 10, string test)
 {
   return false;
 }
