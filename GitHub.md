@@ -48,3 +48,9 @@ git push origin [タグ名]
 // プッシュされていない全てのタグ
 git push origin --tags
 ```
+
+# stash
+`git stash save "message"`  
+`git checkout -b new-branch`  
+`git pop`  
+git work  
